@@ -11,3 +11,9 @@ Tienda Laravel independiente que consume la API. Incluye cat?logo, carrito, cuen
 5. Inicia php artisan serve --port=8001.
 
 La API debe estar encendida. La base de datos y las credenciales de PayPal y Cloudinary pertenecen a la API.
+
+## Repositorios del sistema
+
+- [Administrador](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable)
+- [API](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable_API)
+- [Cliente](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable_Cliente)
